@@ -35,8 +35,8 @@
 ### Output:
 
 
-### Name:
-### Register Number:
+### Name: EBINO RHEMA L
+### Register Number: 26000927
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
